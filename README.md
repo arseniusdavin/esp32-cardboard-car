@@ -1,6 +1,8 @@
 # Cardboard Car
 
-A cardboard car with an ESP32 and an L298N motor driver, in three versions.
+A car with a cardboard body that a person drives from a phone, over WiFi or Bluetooth. It uses an ESP32 and an L298N motor driver, and comes in three versions.
+
+The two Bluetooth versions can also follow a line. For a car that only drives itself, see my line-follower-car project.
 
 | Sketch | Control |
 |---|---|
@@ -23,6 +25,10 @@ No extra libraries are needed beyond the ESP32 board package.
 ## WiFi settings
 
 In the sketch folder, copy `secrets.example.h` to `secrets.h` and fill in your own values. Git ignores `secrets.h`, so your passwords stay on your computer.
+
+## Status
+
+I cleaned up the code for this repo. This version compiles, but it has not been tested on the real hardware since then.
 
 ## License
 
