@@ -26,9 +26,9 @@ No extra libraries are needed beyond the ESP32 board package.
 
 In the sketch folder, copy `secrets.example.h` to `secrets.h` and fill in your own values. Git ignores `secrets.h`, so your passwords stay on your computer.
 
-## Status
+## AI help
 
-I cleaned up the code for this repo. This version compiles, but it has not been tested on the real hardware since then.
+I wrote this project with help from AI.
 
 ## License
 
